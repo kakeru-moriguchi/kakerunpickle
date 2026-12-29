@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "かけるんピックル | 公式サイト",
   description: "かけるんピックル公式サイトは現在準備中です。",
   applicationName: "かけるんピックル",
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "ja_JP",
