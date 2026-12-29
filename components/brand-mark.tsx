@@ -5,14 +5,17 @@ export function BrandMark() {
 
   return (
     <span className="brand-mark" aria-label="かけるんピックル">
-      {officialLogoPath ? (
-        <Image src={officialLogoPath} alt="かけるんピックル" width={220} height={48} priority />
-      ) : (
-        <span className="brand-mark__type" aria-hidden="true">かけるんピックル</span>
-      )}
-      <span className="brand-mark__accent" aria-hidden="true">
-        <i /><i /><i /><i /><i /><i />
+      <span className="brand-mark__identity">
+        {officialLogoPath ? (
+          <Image src={officialLogoPath} alt="かけるんピックル" width={220} height={48} priority />
+        ) : (
+          <span className="brand-mark__type" aria-hidden="true">かけるんピックル</span>
+        )}
+        <span className="brand-mark__accent" aria-hidden="true">
+          <i /><i /><i /><i /><i /><i />
+        </span>
       </span>
+      <span className="brand-mark__descriptor" aria-hidden="true">OFFICIAL<br />WEBSITE</span>
     </span>
   );
 }

@@ -17,7 +17,7 @@ export function SiteHeader() {
           <nav className="site-header__links" aria-label="公式SNS">
             {socialLinks.map(({ label, href }) => (
               <a key={label} href={href} target="_blank" rel="noopener noreferrer">
-                {label}<span aria-hidden="true" className="external-arrow">↗</span>
+                {label}
               </a>
             ))}
           </nav>

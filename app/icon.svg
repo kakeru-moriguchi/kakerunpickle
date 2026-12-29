@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" fill="#f8f8f6"/>
-  <text x="11" y="46" fill="#151515" font-family="Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-5">K</text>
+  <rect width="64" height="64" fill="#0a0a0a"/>
+  <text x="11" y="46" fill="#f8f8f6" font-family="Arial, sans-serif" font-size="47" font-weight="700" letter-spacing="-5">K</text>
   <g transform="translate(11 53)">
     <path d="M0 0h7v2H0z" fill="#d54a47"/>
     <path d="M7 0h7v2H7z" fill="#d68a37"/>
