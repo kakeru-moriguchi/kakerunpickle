@@ -6,6 +6,8 @@ const socialLinks = [
   { label: "OFFICIAL LINE", href: process.env.NEXT_PUBLIC_LINE_URL || "https://lin.ee/TWZaIFL" },
 ];
 
+const menuItems = ["Home", "Sponsors", "profile", "News", "shop", "Links"];
+
 export function SiteHeader() {
   return (
     <header className="site-header">
@@ -22,6 +24,16 @@ export function SiteHeader() {
             ))}
           </nav>
         )}
+        <details className="site-header__menu">
+          <summary aria-label="メニューを開く"><span /><span /><span /></summary>
+          <nav className="site-header__menu-panel" aria-label="メニュー">
+            {menuItems.map((item) => item === "Home" ? (
+              <Link key={item} href="/" aria-current="page">{item}</Link>
+            ) : (
+              <span key={item} className="site-header__menu-pending">{item}</span>
+            ))}
+          </nav>
+        </details>
       </div>
     </header>
   );
