@@ -15,15 +15,13 @@ export function SiteHeader() {
         <Link href="/" className="site-header__brand" aria-label="かけるんピックル ホーム">
           <BrandMark />
         </Link>
-        {socialLinks.length > 0 && (
-          <nav className="site-header__links" aria-label="公式SNS">
-            {socialLinks.map(({ label, href }) => (
-              <a key={label} href={href} target="_blank" rel="noopener noreferrer">
-                {label}
-              </a>
-            ))}
-          </nav>
-        )}
+        <nav className="site-header__nav" aria-label="メインメニュー">
+          {menuItems.map((item) => item === "Home" ? (
+            <Link key={item} href="/" aria-current="page">{item}</Link>
+          ) : (
+            <span key={item}>{item}</span>
+          ))}
+        </nav>
         <details className="site-header__menu">
           <summary aria-label="メニューを開く"><span /><span /><span /></summary>
           <nav className="site-header__menu-panel" aria-label="メニュー">
@@ -35,6 +33,11 @@ export function SiteHeader() {
           </nav>
         </details>
       </div>
+      <nav className="site-header__social-bar" aria-label="公式SNS">
+        {socialLinks.map(({ label, href }) => (
+          <a key={label} href={href} target="_blank" rel="noopener noreferrer">{label}</a>
+        ))}
+      </nav>
     </header>
   );
 }
