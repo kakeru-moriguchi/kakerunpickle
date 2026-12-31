@@ -124,7 +124,9 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
   .site-header__links a:first-child { border-left: 0; }
   .site-header__menu { grid-column: 2; grid-row: 1; margin-left: 0; }
   .site-header__menu summary { min-height: 58px; }
+  .site-header__menu-panel { position: fixed; top: 98px; right: 0; bottom: 0; left: 0; width: auto; padding: 20px 24px; border: 0; border-top: 1px solid var(--line); overflow-y: auto; }
   .coming-soon h1 { font-size: clamp(31px, 9.6vw, 42px); }
   .coming-soon p { margin-inline: auto; }
   .site-footer__inner { gap: 10px; }
 }
+
