@@ -62,19 +62,23 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
 .site-header__menu summary span { display: block; width: 25px; height: 1px; background: var(--ink); }
 .site-header__menu summary:focus-visible { outline: 2px solid var(--ink); outline-offset: -5px; }
 .site-header__menu-panel { position: absolute; top: calc(100% + 43px); right: 0; width: min(320px, 100vw); padding: 12px 28px 18px; border: 1px solid var(--line); background: #050505; display: flex; flex-direction: column; }
-.site-header__menu-panel a, .site-header__menu-panel span { padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 14px; font-weight: 700; text-decoration: none; }
+.site-header__menu-panel a, .site-header__menu-panel span { padding: 14px 0; color: var(--ink); font-size: 14px; font-weight: 700; text-decoration: none; }
 .site-header__menu-panel a:hover { color: #aaa; }
 .site-header__menu-panel .site-header__menu-pending { color: #858585; }
 @media (max-width: 1100px) { .site-header__nav { display: none; } .site-header__menu { margin-left: auto; } }
 
 .coming-soon {
+  position: relative;
+  overflow: hidden;
   flex: 1;
   display: grid;
   place-items: center;
   padding: 92px 24px 116px;
   text-align: center;
 }
-.coming-soon__inner { width: 100%; }
+.coming-soon__art { position: absolute; top: 50%; left: 50%; width: min(78vw, 850px); aspect-ratio: 1; transform: translate(-50%, -50%); opacity: 0.32; filter: blur(8px); mask-image: radial-gradient(ellipse, #000 38%, transparent 73%); pointer-events: none; }
+.coming-soon__art img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.coming-soon__inner { position: relative; z-index: 1; width: 100%; }
 .coming-soon h1 {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
@@ -129,6 +133,7 @@ a:focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
   .site-header__social-bar { min-height: 43px; }
   .site-header__social-bar a { min-width: 0; flex: 1; font-size: 10px; }
   .coming-soon h1 { font-size: clamp(31px, 9.6vw, 42px); }
+  .coming-soon__art { width: 145vw; max-width: 650px; opacity: 0.29; filter: blur(7px); }
   .coming-soon p { margin-inline: auto; }
   .site-footer__inner { gap: 10px; }
 }
